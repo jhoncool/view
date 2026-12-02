@@ -6,19 +6,19 @@
 <meta name="color-scheme" content="light">
 <title>Дом по слоям · 62–47AFL</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M3 14 16 4l13 10v14H3z' fill='%23243f34'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="./assets/viewer-4516ec95bec1ed7a.css">
+<link rel="stylesheet" href="./assets/viewer-13110c8a0ba872e5.css">
 <body class="construction-viewer">
 <header class="workbar">
- <a class="brand" href="#model"><b>Дом по слоям</b><small>62–47AFL</small></a>
+ <a class="brand" href="#work"><b>Дом по слоям</b><small>62–47AFL</small></a>
  <nav aria-label="Этапы строительства" class="stage-nav">
-  <button id="stage-picker" popovertarget="stage-menu"><small>Этап строительства</small><strong id="stage-name">Дом целиком</strong></button>
+  <button id="stage-picker" popovertarget="stage-menu"><small>Раздел</small><strong id="stage-name">Дом целиком</strong></button>
   <div id="stage-menu" popover></div>
  </nav>
  <div class="work-actions">
-  <div id="home-actions"><button id="home-tour">Румтур</button><button id="home-flight">Свободный полёт</button></div>
+  <div id="home-actions"><button popovertarget="tour-menu">Осмотреть дом</button><div id="tour-menu" popover><button id="home-tour">Румтур</button><button id="home-flight">Свободный полёт</button></div></div>
   <a id="back-to-stage" href="#model" hidden>К модели</a>
   <button id="open-stage-files" hidden>Чертежи и материалы</button>
-  <button popovertarget="catalog-menu" id="catalog-picker">Каталоги</button>
+  <button popovertarget="catalog-menu" id="catalog-picker">Документы</button>
   <nav id="catalog-menu" popover aria-label="Каталоги проекта">
    <button id="stage-ledger-entry" hidden>Материалы этапа</button><a href="#sheets">Все чертежи</a><button data-material-ledger="">Все материалы</button>
    <a href="#materials">Проектные ведомости</a><a href="#services">Закладные</a><a href="#audit">Проверка проекта</a>
@@ -27,6 +27,6 @@
  </div>
 </header>
 <div id="pages-mount" aria-busy="true"><p class="workspace-loading" role="status">Загрузка просмотрщика…</p></div>
-<script type="module" src="./assets/boot-2990c6fbfd8397b2.js"></script>
+<script type="module" src="./assets/boot-9e3cdaa72f186bc5.js"></script>
 </body>
 </html>
