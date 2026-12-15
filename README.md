@@ -1,55 +1,35 @@
-# Дом по слоям
+# House v2 · Дом 62-47AFL
 
-**[Открыть 3D-просмотрщик на GitHub Pages](https://jhoncool.github.io/view/)**
+**[Открыть дом](https://jhoncool.github.io/view/)** · [Румтур](https://jhoncool.github.io/view/#tour) · [Чертежи](https://jhoncool.github.io/view/#sheets) · [Материалы](https://jhoncool.github.io/view/#ledger)
 
-У дома есть отдельный обзор с румтуром. Фундамент, кладка, перекрытие и крыша открывают свои сцены и чертежи. Выбранную деталь крыши можно вращать в карточке с размерами. [Дом в 3D](https://jhoncool.github.io/view/#model) · [Крыша](https://jhoncool.github.io/view/#roof)
+На первом экране можно повернуть дом, выбрать этаж, мансарду или фундамент. Нажмите на пол комнаты, чтобы увидеть площадь, или на окно, чтобы сверить размеры проёма и блока. В карточках есть ссылки на листы. При возврате сохраняются ракурс и выбор.
 
-Ендову между гаражом и слуховым окном над входом можно открыть крупным планом. На схеме отмечен участок под свесом. [Примыкание над входом в 3D](https://jhoncool.github.io/view/#entry-valley)
+В разделе [«Строительство»](https://jhoncool.github.io/view/#work) доступны рабочие виды, измерения и исходные записи. [План Фм 1](https://jhoncool.github.io/view/#stage/foundation?view=plan) · [Кладка](https://jhoncool.github.io/view/#stage/masonry) · [Перекрытие](https://jhoncool.github.io/view/#stage/slab) · [Каркас кровли](https://jhoncool.github.io/view/#stage/roof) · [Ендова над входом](https://jhoncool.github.io/view/#entry-valley)
 
-Статическая публикация HTML-просмотрщика единого дома 62–47AFL из проекта `house`.
-В каталоге доступны 48 действующих листов и исходные сканы. У 23 изменённых листов сохранена также исходная оцифровка. В печатном комплекте каждый лист представлен один раз. Печатайте на А3, альбомная ориентация, масштаб 100 %. [Листы проекта](https://jhoncool.github.io/view/#sheets) · [Скачать 48 страниц А3](https://jhoncool.github.io/view/data/house/print-sheets/62-47AFL-A3.pdf).
+## Чертежи и материалы
 
-Все 48 страниц содержат векторную геометрию и выделяемые текстовые подписи. На исправленной ВК-1 ввод воды расположен в 250 мм от осей 1 и Е. По мере прокрутки каталог загружает по одному WebP шириной 800 пикселей на карточку. Векторные чертежи, PDF и сканы 300 dpi загружаются по запросу. Редактируемые исходники и рабочая база хранятся в проекте house.
+В комплекте 48 листов, по одному на каждую позицию. Для 23 листов с исправлениями можно открыть также исходную оцифровку. Все сканы доступны в каталоге. Для печати выберите А3, альбомную ориентацию и масштаб 100 %.
 
-## GitHub Pages
+[Комплект А3](https://jhoncool.github.io/view/data/house/print-sheets/62-47AFL-A3.pdf) · [Три листа Фм 1](https://jhoncool.github.io/view/foundation-plan-A3.pdf) · [Ведомость CSV](https://jhoncool.github.io/view/materials.csv)
 
-В [Settings → Pages](https://github.com/jhoncool/view/settings/pages) выбрано:
+## Публикация
 
-- Source: **Deploy from a branch**.
-- Branch: **main**, папка **/ (root)**.
+Здесь находится готовый сайт House v2. [GitHub Pages](https://github.com/jhoncool/view/settings/pages) публикует корень ветки `main`. Файл `.nojekyll` отключает Jekyll. [Состояние публикации](https://github.com/jhoncool/view/actions).
 
-Файл `.nojekyll` отключает обработку Jekyll. После отправки коммита в `main`
-GitHub автоматически обновляет сайт; результат виден в
-[Actions](https://github.com/jhoncool/view/actions).
+Сайт и репозиторий публичны. Директива `noindex, nofollow, noimageindex` в HTML просит поисковых роботов исключить страницу и изображения из индекса. Доступ к HTML открыт, чтобы роботы могли прочитать директиву.
 
-## Индексация
+### Обновление из проекта house
 
-HTML содержит `<meta name="robots" content="noindex, nofollow, noimageindex">`.
-Это просьба к поддерживающим её поисковикам не индексировать страницу и изображения.
-Сайт и репозиторий публичны; эта настройка не ограничивает доступ по ссылке.
-
-`robots.txt` с запретом обхода не добавлен: поисковик должен прочитать страницу,
-чтобы увидеть `noindex`. На проектном адресе `/view/` файл `robots.txt` также
-не управляет всем доменом. См. [документацию Google о noindex](https://developers.google.com/search/docs/crawling-indexing/block-indexing).
-Настройка HTML не управляет индексацией самого репозитория на github.com.
-
-## Обновление из локального проекта
-
-В проекте `house` можно попросить Codex **«обнови pages»** или вызвать
-[$update-pages](https://github.com/jhoncool/house/blob/main/.agents/skills/update-pages/SKILL.md).
-Скилл запускает сборку, сохраняет `noindex` и проверяет файлы публикации. Команда
-«обнови pages» также отправляет все текущие изменения рабочего проекта в
-`house/main`, публикует сборку из `view/main` и проверяет развёртывание.
-
-При соседних папках `/Users/shangin/g/house` и `/Users/shangin/g/view`:
+Исходный проект и эта рабочая копия должны находиться рядом. Выполните из корня `house` с подготовленным окружением Python 3.12 и Node.js. Для экспорта во временный каталог передайте скрипту параметр `--out-dir`.
 
 ```bash
-cd /Users/shangin/g/house
-HOUSE_PY='/Users/shangin/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3'
-"$HOUSE_PY" tools/build_model.py
-"$HOUSE_PY" /Users/shangin/g/view/scripts/update-viewer.py
+npm ci
+npm run check
+"${HOUSE_PY:-python3}" ../view/scripts/update-viewer.py
 ```
 
-Просмотрщик публикуется как `index.html`, `assets/`, `data/` и `viewer-manifest.json`. Экспортёр проверяет SHA-256 печатных листов и сканов. В манифесте указаны файлы текущей сборки. Предыдущие файлы с хешем в имени остаются доступны вкладкам, открытым до обновления.
+Скрипт пересобирает сайт, сверяет SHA-256 и обновляет файлы в `view`. Состав текущей сборки записан в [манифесте](viewer-manifest.json). Скрипты и инструкции репозитория в него не входят. Сначала обновляется `house/main`, затем `view/main`. После деплоя выполните из `house` проверку с хешем опубликованного коммита.
 
-Для проверки отдельной сборки передайте `--out-dir /path/to/preview`. Другой локальный исходный HTML можно указать первым аргументом.
+```bash
+npm run test:pages -- "https://jhoncool.github.io/view/?v=$(git -C ../view rev-parse HEAD)" ../view
+```

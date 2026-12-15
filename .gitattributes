@@ -1,0 +1,13 @@
+# Serve exactly the bytes hashed in viewer-manifest.json.
+* -text
+*.csv -text whitespace=cr-at-eol
+*.gz binary
+*.pdf binary
+*.jpg binary
+*.webp binary
+# Vite bundles include verbatim Three.js shader strings. Compare their
+# bytes against the manifest and review source diffs in house.
+assets/* linguist-generated=true
+assets/*.js -diff
+README.md text eol=lf
+*.py text eol=lf
